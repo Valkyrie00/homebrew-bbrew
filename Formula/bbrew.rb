@@ -5,21 +5,21 @@
 class Bbrew < Formula
   desc "Modern TUI for managing Homebrew packages and casks on macOS and Linux"
   homepage "https://bold-brew.com"
-  version "2.3.1"
+  version "2.3.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Valkyrie00/bold-brew/releases/download/v2.3.1/bbrew_2.3.1_darwin_amd64.tar.gz"
-      sha256 "f6568f4366f34dd91e531c8ab9c2c9add0ebe968f8c7c94fe24338babd14d669"
+      url "https://github.com/Valkyrie00/bold-brew/releases/download/v2.3.2/bbrew_2.3.2_darwin_amd64.tar.gz"
+      sha256 "5a6f76e6df1dbae3bf2c2d0f5d8302933b2cd8c4761edb6d8461a8c882504ebe"
 
       define_method(:install) do
         bin.install "bbrew"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Valkyrie00/bold-brew/releases/download/v2.3.1/bbrew_2.3.1_darwin_arm64.tar.gz"
-      sha256 "e3b38359330bee84caa93bdb868f23638d366181b148314a3f4e61f58b95984f"
+      url "https://github.com/Valkyrie00/bold-brew/releases/download/v2.3.2/bbrew_2.3.2_darwin_arm64.tar.gz"
+      sha256 "9d5fe4dcde1eb4400ffd6d1a012a1ee0b41271198a888675e42499e33c098133"
 
       define_method(:install) do
         bin.install "bbrew"
@@ -29,15 +29,15 @@ class Bbrew < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Valkyrie00/bold-brew/releases/download/v2.3.1/bbrew_2.3.1_linux_amd64.tar.gz"
-      sha256 "20fbeecd248254d5f7474e4893189524475f9298a36e29f2cb08a86ece93beb1"
+      url "https://github.com/Valkyrie00/bold-brew/releases/download/v2.3.2/bbrew_2.3.2_linux_amd64.tar.gz"
+      sha256 "6c94b2bc1056f56e7cb3e89e04270f336de61f9c8aa8762d8dc373b2b0a44bd1"
       define_method(:install) do
         bin.install "bbrew"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Valkyrie00/bold-brew/releases/download/v2.3.1/bbrew_2.3.1_linux_arm64.tar.gz"
-      sha256 "157a8430831f63b4d61c91a96576f19b533453dbb74e1e95e6ab817abc1433b7"
+      url "https://github.com/Valkyrie00/bold-brew/releases/download/v2.3.2/bbrew_2.3.2_linux_arm64.tar.gz"
+      sha256 "3f579eb4502fabde3b4236e9c36049e60ecb48719b3d5029943465e9a4ca5551"
       define_method(:install) do
         bin.install "bbrew"
       end
