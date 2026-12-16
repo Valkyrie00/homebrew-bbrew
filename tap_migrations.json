@@ -1,0 +1,4 @@
+{
+  "bbrew": "homebrew/core",
+  "bold-brew": "homebrew/core/bbrew"
+}
